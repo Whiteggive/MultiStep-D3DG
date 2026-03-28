@@ -1,6 +1,6 @@
 # Multi-Step Deformable Gaussian Splatting for Dynamic Scene Rendering
 
-![pipeline image](assets/compare.png)
+<img src="assets/compare.png" width="400">
 
 This repository contains the official implementation associated with the paper "Multi-Step Deformable Gaussian Splatting for Dynamic Scene Rendering".
 
